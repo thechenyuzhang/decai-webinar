@@ -1,22 +1,18 @@
 # A Perspective on Decentralizing AI
 
-[Read the four-page webinar brief (PDF)](DecAI.pdf)
+[Read the four-page webinar brief](DecAI.pdf) · [Start with the clinic on page 2](DecAI.pdf#page=2)
 
-A clinic holds a patient's records. Other hospitals may have seen similar cases. What would let these institutions learn from one another while keeping control over what they share?
+A clinic holds a patient’s records. A hospital elsewhere has seen similar cases. How could the two learn from one another while retaining control over what they share?
 
-The brief uses this scenario to introduce a coordination problem. Data, compute and expertise can belong to different organizations, each with its own reasons to participate or decline. A technical design for sharing work also needs a way to verify contributions and distribute benefits.
+## A question to bring to page 2
 
-## Reading guide
+Read the centralized and networked designs twice, once from each side of the exchange. These prompts are a way to discuss the diagram.
 
-| PDF page | What to look for |
+| Participant | A question to settle before joining |
 | --- | --- |
-| 1 | Title and framing |
-| 2 | The clinic example and a comparison of centralized and networked approaches |
-| 3 | Incentives, verification and possible applications in healthcare, finance and supply chains |
-| 4 | Open questions about coordination and the program contact |
+| Clinic contributing data | Who can verify which information left the clinic? |
+| Hospital contributing expertise | Who decides whether its contribution was useful and how to reward it? |
 
-## Discussion prompt
-
-Choose two participants in the clinic example. For each, list one resource they control, one risk of sharing it and one claim they would need to verify before joining. Which of those claims could a technical test settle? Which would still require an agreement?
+An audit record might answer the first question. The second still requires agreement between participants. [Page 3](DecAI.pdf#page=3) connects verification and incentives to proposed applications in healthcare, finance and supply chains. [Page 4](DecAI.pdf#page=4) closes with open questions and the program contact.
 
 The PDF credits the Decentralized AI Program, Camera Culture Group, MIT Media Lab. It is a perspective piece. The applications and economic projections are proposals, with no supporting experiment or clinical evaluation in this repository. The pages are image-based, so text search may miss the headings.
